@@ -53,7 +53,7 @@ RoomSnap needs camera access for LiDAR scanning. Go to Settings → RoomSnap →
 Use the rotation slider at the bottom of the floor plan view to adjust the orientation.
 
 ### Contact Us
-- Email: roomsnap@nanzhang.dev
+- Email: oskar7@qq.com
 - GitHub: https://github.com/seinzn/RoomSnap
 
 ---
@@ -111,5 +111,5 @@ Pro（¥198，一次购买永久使用）解锁：尺寸标注、面积计算、
 使用户型图查看页面底部的旋转滑块调整方向。
 
 ### 联系我们
-- 邮箱：roomsnap@nanzhang.dev
+- 邮箱：oskar7@qq.com
 - GitHub：https://github.com/seinzn/RoomSnap

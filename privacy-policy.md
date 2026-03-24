@@ -40,7 +40,7 @@ We may update this privacy policy from time to time. Any changes will be reflect
 
 ### Contact
 If you have any questions about this privacy policy, please contact us at:
-- Email: roomsnap@nanzhang.dev
+- Email: oskar7@qq.com
 
 ---
 
@@ -82,4 +82,4 @@ Pro 功能通过 Apple App Store 购买。购买交易完全由 Apple 处理。�
 
 ### 联系我们
 如果您对本隐私政策有任何疑问，请通过以下方式联系我们：
-- 邮箱：roomsnap@nanzhang.dev
+- 邮箱：oskar7@qq.com
